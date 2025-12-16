@@ -5,8 +5,171 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SD Negeri Pasirgintung 01 | Website Resmi</title>
   <meta name="description" content="Website resmi SD Negeri Pasirgintung 01. Informasi sekolah, guru, kegiatan, ekstrakurikuler, dan pendaftaran siswa baru.">
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --accent:#6ee7b7;
+      --accent2:#fde047;
+      --accent3:#93c5fd;
+      --bg:#dbffc8;
+      --text:#1e293b;
+      --muted:#64748b;
+      --card:#ffffff;
+      --shadow:0 2px 8px rgba(0,0,0,.05);
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text)}
+    header{background:rgb(159,224,115);position:sticky;top:0;z-index:10;box-shadow:var(--shadow)}
+    .container{max-width:1100px;margin:auto;padding:16px}
+    .nav{display:flex;justify-content:space-between;align-items:center}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:700}
+    nav ul{display:flex;gap:20px;list-style:none}
+    nav a{text-decoration:none;color:var(--text);font-weight:500}
+    nav a:hover{color:var(--accent2)}
+    .cta{background:var(--accent2);padding:8px 16px;border-radius:8px;font-weight:600;color:#064e3b;text-decoration:none}
+
+    .hero{text-align:center;padding:60px 20px;background:linear-gradient(135deg,var(--accent3),var(--accent))}
+    .hero h1{font-size:36px;margin-bottom:10px}
+    .hero p{max-width:700px;margin:auto;margin-bottom:20px;line-height:1.6}
+
+    section{padding:50px 20px}
+    h2{text-align:center;margin-bottom:24px;color:#065f46}
+
+    .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+    .card{background:var(--card);padding:20px;border-radius:12px;box-shadow:var(--shadow);text-align:center}
+
+    form{max-width:400px;margin:auto;display:flex;flex-direction:column;gap:10px}
+    input,button{padding:10px;border-radius:8px;border:1px solid #cbd5e1}
+    button{background:var(--accent2);border:none;font-weight:600;cursor:pointer}
+
+    footer{background:#fff;padding:20px;text-align:center;color:var(--muted)}
+  </style>
 </head>
 <body>
-<p>Versi index.html sudah dirapikan (lengkap ada di chat sebelumnya).</p>
+
+<header>
+  <div class="container nav">
+    <div class="brand">SD Negeri Pasirgintung 01</div>
+    <nav>
+      <ul>
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#sejarah">Sejarah</a></li>
+        <li><a href="#visi">Visi & Misi</a></li>
+        <li><a href="#guru">Guru</a></li>
+        <li><a href="#ekstra">Ekstrakurikuler</a></li>
+        <li><a href="#pendaftaran">Pendaftaran</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section id="beranda" class="hero">
+  <h1>Selamat Datang di SD Negeri Pasirgintung 01</h1>
+  <p>Sekolah dasar yang berkomitmen mencetak generasi cerdas, berkarakter, dan berprestasi.</p>
+  <a href="https://wa.me/6285883439134" class="cta">Hubungi Kami</a>
+</section>
+
+<section id="sejarah">
+  <h2>Sejarah Sekolah</h2>
+  <div class="container">
+    <div class="card">
+      <p>SD Negeri Pasirgintung 01 didirikan oleh para pendidik yang berdedikasi untuk memberikan pendidikan berkualitas bagi masyarakat sekitar.</p>
+    </div>
+  </div>
+</section>
+
+<section id="visi">
+  <h2>Visi & Misi</h2>
+  <div class="grid-3 container">
+    <div class="card">
+      <h3>Visi</h3>
+      <p>Mewujudkan peserta didik yang bahagia, agamis, dan terampil.</p>
+    </div>
+    <div class="card">
+      <h3>Misi</h3>
+      <p>Menciptakan lingkungan belajar yang aman, nyaman, serta inovatif.</p>
+    </div>
+  </div>
+</section>
+
+<section id="guru">
+  <h2>Guru & Staf</h2>
+  <div class="grid-3 container">
+    <div class="card">
+      <img src="KS.jpg" alt="Kepala Sekolah SD Negeri Pasirgintung 01" style="width:180px;height:180px;border-radius:50%;margin-bottom:10px;object-fit:cover;">
+      <h3>Bapak Jejen Muhidin, S.Pd., M.Pd.</h3>
+      <p>Kepala Sekolah</p>
+    </div>
+    <div class="card">
+      <img src="kls 6.jpeg" alt="Guru Kelas 6 SD Negeri Pasirgintung 01" style="width:180px;height:180px;border-radius:50%;margin-bottom:10px;object-fit:cover;">
+      <h3>Bapak Daday, S.Pd.</h3>
+      <p>Guru Kelas VI</p>
+    </div>
+    <div class="card">
+      <img src="kls 5.jpeg" alt="Guru Kelas 5 SD Negeri Pasirgintung 01" style="width:180px;height:180px;border-radius:50%;margin-bottom:10px;object-fit:cover;">
+      <h3>Ibu Dewi Puspita, S.Pd.</h3>
+      <p>Guru Kelas V</p>
+    </div>
+    <div class="card">
+      <img src="kls 4.jpeg" alt="Guru Kelas 4 SD Negeri Pasirgintung 01" style="width:180px;height:180px;border-radius:50%;margin-bottom:10px;object-fit:cover;">
+      <h3>Ibu Eros Rosmina, S.Pd.</h3>
+      <p>Guru Kelas IV</p>
+    </div>
+    <div class="card">
+      <img src="kls_3-removebg-preview.png" alt="Guru Kelas 3 SD Negeri Pasirgintung 01" style="width:180px;height:180px;border-radius:50%;margin-bottom:10px;object-fit:cover;">
+      <h3>Ibu Tia Elistari</h3>
+      <p>Guru Kelas III</p>
+    </div>
+    <div class="card">
+      <img src="kls 2.jpeg" alt="Guru Kelas 2 SD Negeri Pasirgintung 01" style="width:180px;height:180px;border-radius:50%;margin-bottom:10px;object-fit:cover;">
+      <h3>Ibu Idah Saadah, S.Pd.</h3>
+      <p>Guru Kelas II</p>
+    </div>
+    <div class="card">
+      <img src="kls_1-removebg-preview.png" alt="Guru Kelas 1 SD Negeri Pasirgintung 01" style="width:180px;height:180px;border-radius:50%;margin-bottom:10px;object-fit:cover;">
+      <h3>Ibu Nurul Khofifah, S.Pd.</h3>
+      <p>Guru Kelas I</p>
+    </div>
+    <div class="card">
+      <img src="mg hasan.jpeg" alt="Operator SD Negeri Pasirgintung 01" style="width:180px;height:180px;border-radius:50%;margin-bottom:10px;object-fit:cover;">
+      <h3>Muhammad Fatir</h3>
+      <p>Operator Sekolah</p>
+    </div>
+    <div class="card">
+      <img src="mg hasan.jpeg" alt="Penjaga Sekolah SD Negeri Pasirgintung 01" style="width:180px;height:180px;border-radius:50%;margin-bottom:10px;object-fit:cover;">
+      <h3>Nurhasan</h3>
+      <p>Penjaga Sekolah</p>
+    </div>
+  </div>
+</section>
+
+<section id="ekstra">
+  <h2>Ekstrakurikuler</h2>
+  <div class="grid-3 container">
+    <div class="card"><h3>Pramuka</h3><p>Membentuk disiplin dan kemandirian</p></div>
+    <div class="card"><h3>Komputer</h3><p>Meningkatkan literasi teknologi</p></div>
+    <div class="card"><h3>Tari</h3><p>Melestarikan budaya bangsa</p></div>
+  </div>
+</section>
+
+<section id="pendaftaran">
+  <h2>Pendaftaran Siswa Baru</h2>
+  <form>
+    <input type="text" placeholder="Nama Lengkap" required>
+    <input type="email" placeholder="Email" required>
+    <button>Kirim Pendaftaran</button>
+  </form>
+</section>
+
+<footer>
+  © <span id="year"></span> SD Negeri Pasirgintung 01
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
 </body>
 </html>
